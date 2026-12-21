@@ -51,72 +51,92 @@
 
 ---
 
-
 ## ⚡ Skills & Abilities
 
 ### 💻 Programming Languages
 
-<img src="https://skillicons.dev/icons?i=php,python,js,dart,java,kotlin,c,html,css" alt="PHP, Python, JavaScript, Dart, Java, Kotlin, C, HTML, and CSS"/>
+<p>
+  <img src="https://skillicons.dev/icons?i=php,python,js,dart,java,kotlin,c,html,css" alt="Programming Languages"/>
+</p>
 
 ### 🌐 Web Development
 
-<img src="https://skillicons.dev/icons?i=laravel,nextjs,react,tailwind" alt="Laravel, Next.js, React, and Tailwind CSS"/>
-
-<img src="https://img.shields.io/badge/REST%20API-005571?style=flat-square&logo=fastapi&logoColor=white" alt="REST API"/>
-<img src="https://img.shields.io/badge/Backend%20Development-333333?style=flat-square" alt="Backend Development"/>
-<img src="https://img.shields.io/badge/Frontend%20Development-1572B6?style=flat-square" alt="Frontend Development"/>
+<p>
+  <img src="https://skillicons.dev/icons?i=laravel,nextjs,react,tailwind" alt="Laravel, Next.js, React, and Tailwind CSS"/>
+</p>
+<p>
+  <img src="https://img.shields.io/badge/REST%20API-005571?style=flat-square&logo=fastapi&logoColor=white" alt="REST API"/>
+  <img src="https://img.shields.io/badge/Backend%20Development-333333?style=flat-square" alt="Backend Development"/>
+  <img src="https://img.shields.io/badge/Frontend%20Development-1572B6?style=flat-square" alt="Frontend Development"/>
+</p>
 
 ### 📱 Mobile Development
 
-<img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,androidstudio" alt="Flutter, Dart, Kotlin, and Android Studio"/>
-
-<img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose"/>
-<img src="https://img.shields.io/badge/CameraX-3DDC84?style=flat-square&logo=android&logoColor=white" alt="CameraX"/>
-<img src="https://img.shields.io/badge/ONNX%20Runtime%20Mobile-005CED?style=flat-square&logo=onnx&logoColor=white" alt="ONNX Runtime Mobile"/>
+<p>
+  <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,androidstudio" alt="Flutter, Dart, Kotlin, and Android Studio"/>
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose"/>
+  <img src="https://img.shields.io/badge/CameraX-3DDC84?style=flat-square&logo=android&logoColor=white" alt="CameraX"/>
+  <img src="https://img.shields.io/badge/ONNX%20Runtime%20Mobile-005CED?style=flat-square&logo=onnx&logoColor=white" alt="ONNX Runtime Mobile"/>
+</p>
 
 ### 🤖 AI, Machine Learning & Computer Vision
 
-<img src="https://skillicons.dev/icons?i=pytorch,opencv" alt="PyTorch and OpenCV"/>
-
-<img src="https://img.shields.io/badge/YOLOv12-00FFFF?style=flat-square&logo=yolo&logoColor=black" alt="YOLO"/>
-<img src="https://img.shields.io/badge/RF--DETR-6A5ACD?style=flat-square" alt="RF-DETR"/>
-<img src="https://img.shields.io/badge/TorchVision-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="TorchVision"/>
-<img src="https://img.shields.io/badge/EfficientNet-4285F4?style=flat-square" alt="EfficientNet"/>
-<img src="https://img.shields.io/badge/MobileNetV3-34A853?style=flat-square" alt="MobileNetV3"/>
-<img src="https://img.shields.io/badge/PANet%20%7C%20FPN-7952B3?style=flat-square" alt="PANet and FPN"/>
-<img src="https://img.shields.io/badge/Albumentations-FF6F00?style=flat-square" alt="Albumentations"/>
-<img src="https://img.shields.io/badge/Optuna-2D6DB5?style=flat-square" alt="Optuna"/>
-<img src="https://img.shields.io/badge/ONNX-005CED?style=flat-square&logo=onnx&logoColor=white" alt="ONNX"/>
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,opencv" alt="PyTorch and OpenCV"/>
+</p>
+<p>
+  <img src="https://img.shields.io/badge/YOLOv12-00FFFF?style=flat-square&logo=yolo&logoColor=black" alt="YOLOv12"/>
+  <img src="https://img.shields.io/badge/RF--DETR-6A5ACD?style=flat-square" alt="RF-DETR"/>
+  <img src="https://img.shields.io/badge/TorchVision-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="TorchVision"/>
+  <img src="https://img.shields.io/badge/EfficientNet-4285F4?style=flat-square" alt="EfficientNet"/>
+  <img src="https://img.shields.io/badge/MobileNetV3-34A853?style=flat-square" alt="MobileNetV3"/>
+  <img src="https://img.shields.io/badge/PANet%20%7C%20FPN-7952B3?style=flat-square" alt="PANet and FPN"/>
+  <img src="https://img.shields.io/badge/Albumentations-FF6F00?style=flat-square" alt="Albumentations"/>
+  <img src="https://img.shields.io/badge/Optuna-2D6DB5?style=flat-square" alt="Optuna"/>
+  <img src="https://img.shields.io/badge/ONNX-005CED?style=flat-square&logo=onnx&logoColor=white" alt="ONNX"/>
+</p>
 
 ### ⚙️ Model Optimization & AI Deployment
 
-<img src="https://img.shields.io/badge/Structured%20Pruning-6C63FF?style=flat-square" alt="Structured Pruning"/>
-<img src="https://img.shields.io/badge/Quantization-009688?style=flat-square" alt="Model Quantization"/>
-<img src="https://img.shields.io/badge/PTQ%20%7C%20QAT-00897B?style=flat-square" alt="PTQ and QAT"/>
-<img src="https://img.shields.io/badge/FP32%20%7C%20FP16-1976D2?style=flat-square" alt="FP32 and FP16"/>
-<img src="https://img.shields.io/badge/INT8%20Inference-E65100?style=flat-square" alt="INT8 Inference"/>
-<img src="https://img.shields.io/badge/Mobile%20AI%20Deployment-3F51B5?style=flat-square" alt="Mobile AI Deployment"/>
-<img src="https://img.shields.io/badge/CPU%20%7C%20NNAPI-607D8B?style=flat-square" alt="CPU and NNAPI"/>
+<p>
+  <img src="https://img.shields.io/badge/Structured%20Pruning-6C63FF?style=flat-square" alt="Structured Pruning"/>
+  <img src="https://img.shields.io/badge/Quantization-009688?style=flat-square" alt="Quantization"/>
+  <img src="https://img.shields.io/badge/PTQ%20%7C%20QAT-00897B?style=flat-square" alt="PTQ and QAT"/>
+  <img src="https://img.shields.io/badge/FP32%20%7C%20FP16-1976D2?style=flat-square" alt="FP32 and FP16"/>
+  <img src="https://img.shields.io/badge/INT8%20Inference-E65100?style=flat-square" alt="INT8 Inference"/>
+  <img src="https://img.shields.io/badge/Mobile%20AI%20Deployment-3F51B5?style=flat-square" alt="Mobile AI Deployment"/>
+  <img src="https://img.shields.io/badge/CPU%20%7C%20NNAPI-607D8B?style=flat-square" alt="CPU and NNAPI"/>
+</p>
 
 ### 🗄️ Database Management
 
-<img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite" alt="MySQL, PostgreSQL, and SQLite"/>
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite" alt="MySQL, PostgreSQL, and SQLite"/>
+</p>
 
 ### 🛠️ Development Tools & DevOps
 
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vercel" alt="Git, GitHub, Docker, Linux, and Vercel"/>
-
-<img src="https://img.shields.io/badge/WSL-Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white" alt="WSL and Ubuntu"/>
-<img src="https://img.shields.io/badge/Apache-D22128?style=flat-square&logo=apache&logoColor=white" alt="Apache"/>
-<img src="https://img.shields.io/badge/ADB-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android Debug Bridge"/>
-<img src="https://img.shields.io/badge/Tmux-1BB91F?style=flat-square&logo=tmux&logoColor=white" alt="Tmux"/>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vercel" alt="Git, GitHub, Docker, Linux, and Vercel"/>
+</p>
+<p>
+  <img src="https://img.shields.io/badge/WSL-Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white" alt="WSL and Ubuntu"/>
+  <img src="https://img.shields.io/badge/Apache-D22128?style=flat-square&logo=apache&logoColor=white" alt="Apache"/>
+  <img src="https://img.shields.io/badge/ADB-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android Debug Bridge"/>
+  <img src="https://img.shields.io/badge/Tmux-1BB91F?style=flat-square&logo=tmux&logoColor=white" alt="Tmux"/>
+</p>
 
 ### 📊 Data, Design & Networking
 
-<img src="https://skillicons.dev/icons?i=figma,canva" alt="Figma and Canva"/>
-
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI"/>
-<img src="https://img.shields.io/badge/Cisco-049FD9?style=flat-square&logo=cisco&logoColor=white" alt="Cisco"/>
+<p>
+  <img src="https://skillicons.dev/icons?i=figma,canva" alt="Figma and Canva"/>
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI"/>
+  <img src="https://img.shields.io/badge/Cisco-049FD9?style=flat-square&logo=cisco&logoColor=white" alt="Cisco"/>
+</p>
 
 ### 🧩 Technical Areas
 
@@ -132,7 +152,6 @@
 - ONNX Model Conversion & Deployment
 - Mobile AI Performance Benchmarking
 - Version Control & Linux Development Environment
-
 
 ---
 
