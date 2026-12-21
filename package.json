@@ -1,0 +1,6 @@
+{
+  "name": "gabesimanjuntak",
+  "type": "module",
+  "scripts": { "generate:pacman": "node scripts/generate-pacman.mjs" },
+  "dependencies": { "pacman-contribution-graph": "5.5.2" }
+}
